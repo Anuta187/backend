@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-socketio[asgi]
+aiohttp
+websockets
+opencv-python
+numpy
